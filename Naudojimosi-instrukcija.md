@@ -7,7 +7,7 @@
 * Administratoriaus panelėje paspaudžiame „Sales“ > „Orders“ ir matome, jog čia įkrito mūsų užsakymas. 
 
 * Pažymime kurio užsakymo norime sugeneruoti lipduką ir viršuje spaudžiame „Generate omnivalt module label“ oranžinį mygtuką.
-![](https://mijora.ams3.digitaloceanspaces.com/5.	2.png)
+![](https://mijora.ams3.digitaloceanspaces.com/2.png)
  
 
 * Gavome Omniva lipduką.
