@@ -12,7 +12,7 @@ Modulis diegiamas naudojant vqmod https://github.com/vqmod/vqmod/wiki failų red
 * Opencart administratoriaus teises (įdiegti, redaguoti puslapio prieinamumą ir taip toliau)
 
 ### Diegimo instrukcijos
-**      Svarbu!!! Neperašinėkite serveryje esančiu failų neįsitikinus, jog tai nepažeis sistemos.**
+**Svarbu!!! Neperašinėkite serveryje esančiu failų neįsitikinus, jog tai nepažeis sistemos.**
 
 * Išarchyvuoti OmnivaLt modulio programą. 
 * Įkelti failus į parduotuvės ftp serverį.
@@ -25,4 +25,4 @@ Modulis diegiamas naudojant vqmod https://github.com/vqmod/vqmod/wiki failų red
 * Jei, kur atsiranda klaidų susijusių su vqmod ar pan, patikrinkite, ar vqmod sukonfiguruotas tinkamai. Pašalinkite vqmod/cache aplanke esančius failus, perkraukite puslapį. 
 * Jei modulis įdiegtas kartu su vqmod, jis turi cache aplanke ir jos kraunamos. Kad klausytumėte xml failų pasikeitimų, išsiųskite xml aplanką vėliausiai, arba redaguokite bet kuri xml kataloge esantį xml faila pridedant space/enter ir išsaugokite.Tai informuoja vqmod, jog failai pasikeite ir cache bus automatiskai perkrauti su naujiausiais parduotuvės duomenimis.
         
-**Iškilus klausimams rašykite elektroniniu paštu su jūsų svarstoma problema. **
+**Iškilus klausimams rašykite elektroniniu paštu su jūsų svarstoma problema.**
