@@ -1,14 +1,12 @@
 [Naudojimosi Video](https://mijora.ams3.digitaloceanspaces.com/Opencart%201.5%20original.webm)
 
-* Pasirenkate prekę, užpildote duomenis, pasirenkate apmokėjimo būdą.
-* Prekės pristatymo būdo pasirinkimo metu spaudžiame ant Omnivos terminalo ir iš sąrašo renkamės kur prekė bus atsiimta.
-![img1](https://mijora.ams3.digitaloceanspaces.com/1.png)
- 
-* Administratoriaus panelėje paspaudžiame „Sales“ > „Orders“ ir matome, jog čia įkrito mūsų užsakymas. 
-
-* Pažymime kurio užsakymo norime sugeneruoti lipduką ir viršuje spaudžiame „Generate omnivalt module label“ oranžinį mygtuką.
-![](https://mijora.ams3.digitaloceanspaces.com/2.png)
- 
-
-* Gavome Omniva lipduką.
- ![](https://mijora.ams3.digitaloceanspaces.com/3.png)
+* Administratoriaus panelėje paspaudus "Omnivalt > Manifest" matome visus užsakymus, kurie bus siunčiami per Omniva. Čia galite generuoti lipdukus, rūšiuoti, skirstyti ar generuoti manifestą.
+![](https://mijora.ams3.digitaloceanspaces.com/1.PNG)
+* Paspaudus ant užsakymo galime redaguoti užsakymą, keisti duomenis.
+![](https://mijora.ams3.digitaloceanspaces.com/2.PNG)
+* Jeigu norime sugeneruoti lipduką, pažymime užsakymą ir spaudžiame mygtuką "Label" ir gauname sugeneruotą lipduką.
+![](https://mijora.ams3.digitaloceanspaces.com/3.PNG)
+* Taip pat galima sugeneruoti manifestą, spaudžiant "Manifest" mygtuką.
+![](https://mijora.ams3.digitaloceanspaces.com/4.PNG)
+* Jeigu iškyla klausimų spauskite "Courier" kur būsite nukreipti į kur galite kreiptis.
+![](https://mijora.ams3.digitaloceanspaces.com/5.PNG)
