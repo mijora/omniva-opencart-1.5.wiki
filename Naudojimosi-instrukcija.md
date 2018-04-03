@@ -1,4 +1,4 @@
-[Naudojimosi Video](https://mijora.ams3.digitaloceanspaces.com/Opencart%201.5%20original.webm)
+[Naudojimosi Video](https://mijora.ams3.digitaloceanspaces.com/Opencart%201.5%202018%20geras.webm)
 
 * Administratoriaus panelėje paspaudus "Omnivalt > Manifest" matome visus užsakymus, kurie bus siunčiami per Omniva. Čia galite generuoti lipdukus, rūšiuoti, skirstyti ar generuoti manifestą.
 ![](https://mijora.ams3.digitaloceanspaces.com/1.PNG)
