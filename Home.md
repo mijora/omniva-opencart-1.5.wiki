@@ -1,5 +1,9 @@
 Welcome to the omniva-opencart-1.5 wiki!
 
+[Parsisiųsti diegimo instrukciją (PDF)](https://mijora.ams3.digitaloceanspaces.com/omniva%20opencart%201_5.pdf)
+
+[Parsisiųsti naudojimosi instrukciją (PDF)](https://mijora.ams3.digitaloceanspaces.com/OPENCART%201.5%20instrukcija%20original.pdf)
+
 http://opencart15.omniva.mijora.lt/admin/
 
 > omniva<br>
